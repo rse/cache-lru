@@ -131,9 +131,9 @@ class CacheLRU {
             bucket = {
                 older:   null,
                 newer:   null,
-                key:     key,
-                val:     val,
-                expires: expires
+                key,
+                val,
+                expires
             }
             this._index[key] = bucket
             this._attach(bucket)
