@@ -33,7 +33,7 @@ module.exports = function (grunt) {
         /* eslint quote-props: off */
         eslint: {
             options: {
-                configFile: "eslint.yaml"
+                overrideConfigFile: "eslint.yaml"
             },
             "gruntfile": [ "Gruntfile.js" ],
             "cache-lru": [ "src/**/*.js" ]
