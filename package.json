@@ -6,7 +6,7 @@
     "main":        "lib/cache-lru.js",
     "repository": {
         "type": "git",
-        "url":  "https://github.com/rse/cache-lru.git"
+        "url":  "git+https://github.com/rse/cache-lru.git"
     },
     "author": {
         "name":  "Dr. Ralf S. Engelschall",
